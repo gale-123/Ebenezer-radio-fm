@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Staff | Ebenezer FM Radio (96.7 MHz)</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/EBFM-radio.png" width="21" height="21" />
+</head>
+<body>
+  <!-- Top Live Stream Bar -->
+  <div class="live-bar">
+    <div class="container live-bar-inner">
+      <div class="live-status">
+        <span class="pulse-dot"></span>
+        <span class="badge">ON AIR NOW</span>
+        <span id="current-show-title" class="show-name">Morning Glory &amp; Community Devotion</span>
+      </div>
+      <div class="audio-controls">
+        <button id="play-pause-btn" class="btn-play" aria-label="Play or Pause Live Stream">
+          <span id="play-icon">&#9654;</span> <span id="play-text">Listen Live</span>
+        </button>
+        <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.8" aria-label="Volume" />
+        <span id="stream-status" class="stream-note">96.7 MHz &bull; Ready to stream</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="images/EBFM-radio.png" alt="Ebenezer FM Logo" width="150" height="50">
+        <div class="brand-text">
+          <h1>Ebenezer FM</h1>
+          <span>96.7 MHz &bull; Voice of Hope</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+
+          <li class="has-dropdown">
+            <a href="index.html#about" class="nav-link dropdown-toggle">About Us <span class="arrow">&#9662;</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#about">Station Profile &amp; History</a></li>
+              <li><a href="index.html#mission">Mission, Vision &amp; Values</a></li>
+              <li><a href="index.html#coverage">Broadcast Coverage</a></li>
+              <li><a href="index.html#board-of-governors">Board of Governors</a></li>
+              <li><a href="index.html#presenters">Featured Shows</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <a href="index.html#schedule" class="nav-link dropdown-toggle">Programs <span class="arrow">&#9662;</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#schedule" data-filter="all">Full Weekly Schedule</a></li>
+              <li><a href="index.html#schedule" data-filter="gospel">Gospel &amp; Inspiration</a></li>
+              <li><a href="index.html#schedule" data-filter="news">News &amp; Current Affairs</a></li>
+              <li><a href="index.html#schedule" data-filter="youth">Youth &amp; Education</a></li>
+              <li><a href="index.html#schedule" data-filter="community">Community Talk Shows</a></li>
+            </ul>
+          </li>
+
+          <li><a href="staff.html" class="nav-link">Staff</a></li>
+
+          <li class="has-dropdown">
+            <a href="index.html#media" class="nav-link dropdown-toggle">Media &amp; News <span class="arrow">&#9662;</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#news">Latest Community News</a></li>
+              <li><a href="index.html#gallery">Studio &amp; Event Gallery</a></li>
+              <li><a href="index.html#podcasts">On-Demand Podcasts</a></li>
+            </ul>
+          </li>
+
+          <li><a href="index.html#contact" class="nav-link btn-nav-cta">Contact &amp; Requests</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="hero-pill">Ebenezer FM 96.7 MHz Team</span>
+      <h2>Meet Our Radio Station Staff</h2>
+      <p>
+        From management and finance to production, on-air presenters, facilities, and security &mdash; meet the 8 dedicated team members serving our listeners every day.
+      </p>
+    </div>
+  </section>
+
+  <!-- 8 Staff Directory Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="staff-filter-bar">
+        <button class="tab-btn active" data-role="all">All Staff (8)</button>
+        <button class="tab-btn" data-role="management">Management &amp; Finance</button>
+        <button class="tab-btn" data-role="broadcast">Producer &amp; Presenters</button>
+        <button class="tab-btn" data-role="support">Support &amp; Security</button>
+      </div>
+
+      <div class="staff-grid" id="staff-grid">
+        <article class="staff-card" data-group="management">
+          <div class="staff-photo">
+            <img src="images/staff/Amba Alex luis.png" alt="Amba Alex Luis - Station Manager" width="792" height="880" />          </div>
+          <div class="staff-info">
+            <span class="role-badge">Station Manager</span>
+            <h3>Amba Alex Luis</h3>
+            <p>Oversees station strategy, editorial standards, community partnerships, and daily broadcasting operations.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="management">
+          <div class="staff-photo">
+            <img src="images/staff/7.jpg" alt="Mama Kelele - Finance Officer" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Finance Officer</span>
+            <h3>Mama Kelele</h3>
+            <p>Manages station budgeting, sponsorships, advertising accounts, payroll, and financial reporting.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="broadcast">
+          <div class="staff-photo">
+            <img src="images/staff/8.jpg" alt="Nyuma Benzamine - Program Producer" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Program Producer</span>
+            <h3>Nyuma Benzamine</h3>
+            <p>Coordinates show production, audio engineering, live outside broadcasts, and on-demand podcast editing.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="broadcast">
+          <div class="staff-photo">
+            <img src="images/staff/5.jpg" alt="Gonda Kennedy - Radio Presenter" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Radio Presenter</span>
+            <h3>Gonda Kennedy</h3>
+            <p>Lead host of <em>Morning Glory &amp; Devotion</em>, bringing daily inspiration, news headlines, and morning energy.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="broadcast">
+          <div class="staff-photo">
+            <img src="images/staff/6.jpg" alt="Kitonga Joseph - Radio Presenter" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Radio Presenter</span>
+            <h3>Kitonga Joseph</h3>
+            <p>Host of <em>Midday Community Pulse</em>, facilitating listener call-ins, civic forums, and local spotlights.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="broadcast">
+          <div class="staff-photo">
+            <img src="images/staff/1.jpg" alt="Anna Lou - Radio Presenter" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Radio Presenter</span>
+            <h3>Anna Lou</h3>
+            <p>Host of <em>Evening Praise &amp; Reflections</em>, curating gospel worship sessions and listener dedications.</p>
+          </div>
+        </article>
+		
+		<article class="staff-card" data-group="broadcast">
+          <div class="staff-photo">
+            <img src="images/staff/1.jpg" alt="Maring Peter - Radio Presenter" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Radio Presenter</span>
+            <h3>Maring Peter</h3>
+            <p>Host of <em>Evening Praise &amp; Reflections</em>, curating gospel worship sessions and listener dedications.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="support">
+          <div class="staff-photo">
+            <img src="images/staff/cleaner.png" alt="Mary Juan - Station Cleaner" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Station Cleaner</span>
+            <h3>Mary Juan</h3>
+            <p>Maintains clean, hygienic, and welcoming studios, offices, and guest waiting areas every day.</p>
+          </div>
+        </article>
+
+        <article class="staff-card" data-group="support">
+          <div class="staff-photo">
+            <img src="images/staff/guard.png" alt="Peter Deng - Security Guard" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Security Guard</span>
+            <h3>Peter Deng</h3>
+            <p>Ensures 24/7 safety of the broadcast compound, transmission equipment, staff, and studio visitors.</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center; margin-top: 2.5rem;">
+        <a href="index.html" class="btn btn-primary">&larr; Back to Home Page</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ebenezer FM Radio</h3>
+        <p>Broadcasting hope, truth, music, and community empowerment 24/7 on 96.7 MHz.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html#about">Station Profile</a></li>
+          <li><a href="index.html#board-of-governors">Board of Governors (8)</a></li>
+          <li><a href="index.html#schedule">Program Schedule</a></li>
+          <li><a href="staff.html">Our Staff (8 Members)</a></li>
+          <li><a href="index.html#contact">Advertise With Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="index.html#schedule">Morning Glory</a></li>
+          <li><a href="index.html#schedule">Community Pulse</a></li>
+          <li><a href="index.html#schedule">Youth &amp; Campus Hour</a></li>
+          <li><a href="index.html#schedule">Evening Praise</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ebenezer FM Radio (96.7 MHz). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

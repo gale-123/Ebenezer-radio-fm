@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ebenezer FM Radio | Voice of Hope &amp; Community (96.7 MHz)</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/EBFM-radio.png" width="21" height="21" />
+</head>
+<body>
+  <!-- Top Live Stream Bar -->
+  <div class="live-bar">
+    <div class="container live-bar-inner">
+      <div class="live-status">
+        <span class="pulse-dot"></span>
+        <span class="badge">ON AIR NOW</span>
+        <span id="current-show-title" class="show-name">Morning Glory &amp; Community Devotion</span>
+      </div>
+      <div class="audio-controls">
+        <button id="play-pause-btn" class="btn-play" aria-label="Play or Pause Live Stream">
+          <span id="play-icon">&#9654;</span> <span id="play-text">Listen Live</span>
+        </button>
+        <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.8" aria-label="Volume" />
+        <span id="stream-status" class="stream-note">96.7 MHz &bull; Ready to stream</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="images/EBFM-radio.png" alt="Ebenezer FM Logo" width="150" height="50">
+        <div class="brand-text">
+          <h1>Ebenezer FM</h1>
+          <span>96.7 MHz &bull; Voice of Hope</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link active">Home</a></li>
+
+          <li class="has-dropdown">
+            <a href="index.html#about" class="nav-link dropdown-toggle">About Us <span class="arrow">&#9662;</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#about">Station Profile &amp; History</a></li>
+              <li><a href="index.html#mission">Mission, Vision &amp; Values</a></li>
+              <li><a href="index.html#coverage">Broadcast Coverage</a></li>
+              <li><a href="index.html#board-of-governors">Board of Governors</a></li>
+              <li><a href="index.html#presenters">Featured Shows</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <a href="index.html#schedule" class="nav-link dropdown-toggle">Programs <span class="arrow">&#9662;</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#schedule" data-filter="all">Full Weekly Schedule</a></li>
+              <li><a href="index.html#schedule" data-filter="gospel">Gospel &amp; Inspiration</a></li>
+              <li><a href="index.html#schedule" data-filter="news">News &amp; Current Affairs</a></li>
+              <li><a href="index.html#schedule" data-filter="youth">Youth &amp; Education</a></li>
+              <li><a href="index.html#schedule" data-filter="community">Community Talk Shows</a></li>
+            </ul>
+          </li>
+
+          <li><a href="staff.html" class="nav-link">Staff</a></li>
+
+          <li class="has-dropdown">
+            <a href="index.html#media" class="nav-link dropdown-toggle">Media &amp; News <span class="arrow">&#9662;</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#news">Latest Community News</a></li>
+              <li><a href="index.html#gallery">Studio &amp; Event Gallery</a></li>
+              <li><a href="index.html#podcasts">On-Demand Podcasts</a></li>
+            </ul>
+          </li>
+
+          <li><a href="index.html#contact" class="nav-link btn-nav-cta">Contact &amp; Requests</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="images/youth.avif" alt="Ebenezer FM Broadcast Studio" class="hero-bg" onerror="this.style.display='none'" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-pill">Broadcasting Truth, Music &amp; Community Impact &bull; 96.7 MHz</span>
+      <h2>Your Trusted Companion Every Hour of the Day</h2>
+      <p>
+        Ebenezer FM Radio brings together uplifting gospel music, credible local and national news,
+        educational talk shows, and vibrant community engagement across the airwaves and online.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="hero-listen-btn">&#9654; Tune In Live Now (96.7 FM)</button>
+        <a href="staff.html" class="btn btn-outline">Meet Our Radio Staff</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>24/7</strong>
+          <span>Non-Stop Broadcast</span>
+        </div>
+        <div class="stat">
+          <strong>96.7 FM</strong>
+          <span>Crystal Clear Frequency</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Community Driven</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Station Profile & Mission -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Station Profile</span>
+        <h2>About Ebenezer FM Radio</h2>
+        <p>Rooted in integrity, service, and hope &mdash; connecting families, youth, and leaders through purposeful broadcasting.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Who We Are</h3>
+          <p>
+            Ebenezer FM Radio is a premier community-focused radio station dedicated to informing,
+            educating, and inspiring listeners of all ages. Built on the pillar of positive transformation,
+            our programming blends soulful gospel rhythms, balanced journalism, and interactive dialogue.
+          </p>
+          <ul class="check-list">
+            <li>High-definition terrestrial FM (96.7 MHz) &amp; global digital streaming</li>
+            <li>Multilingual community programming &amp; local news bulletins</li>
+            <li>Live outside broadcasts for civic, educational &amp; faith events</li>
+          </ul>
+        </div>
+
+        <div id="mission" class="mission-cards">
+          <div class="info-box">
+            <h4>Our Mission</h4>
+            <p>To empower communities with accurate information, wholesome entertainment, and spiritually uplifting content that fosters unity and progress.</p>
+          </div>
+          <div class="info-box">
+            <h4>Our Vision</h4>
+            <p>To be the leading voice of hope, credible news, and constructive community dialogue in the region and beyond.</p>
+          </div>
+          <div id="coverage" class="info-box">
+            <h4>Broadcast Reach</h4>
+            <p>Covering urban centers and surrounding rural counties on 96.7 FM stereo, plus worldwide listeners via our web audio player.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Board of Governors (8 Members) -->
+  <section id="board-of-governors" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Governance &amp; Oversight</span>
+        <h2>Board of Governors</h2>
+        <p>Meet the 8 governors guiding Ebenezer FM Radio (96.7 MHz) with strategic vision, community accountability, and editorial integrity.</p>
+      </div>
+
+      <div class="staff-grid">
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/David Kaya.jpg" alt="Bishop David Kaya - Board Chairperson" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Board Chairperson</span>
+            <h3>Bishop David Kaya</h3>
+            <p>Chairs board sessions, upholds moral and spiritual values, and guides long-term station vision.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/2.jpg" alt="Abigo - Vice Chairperson" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Vice Chairperson</span>
+            <h3>Abigo</h3>
+            <p>Supports executive oversight, public health and civic programming standards, and board committees.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/3.jpg" alt="Tylor - Governance & Policy" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Governance &amp; Policy</span>
+            <h3>Tylor</h3>
+            <p>Advises on broadcast policy, public accountability, and constructive community dialogue.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/4.jpg" alt="Christine - Board Treasurer" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Board Treasurer</span>
+            <h3>Christine</h3>
+            <p>Reviews financial sustainability, audit controls, budget planning, and grant stewardship.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/5.jpg" alt="GRT - Education & Youth" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Education &amp; Youth</span>
+            <h3>GRT</h3>
+            <p>Champions youth mentorship, educational broadcasts, and campus-community initiatives.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/6.jpg" alt="Patol - Community Outreach" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Community Outreach</span>
+            <h3>Patol</h3>
+            <p>Connects listener feedback, grassroots projects, and rural outreach across 96.7 MHz coverage areas.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/7.jpg" alt="Advocate Bismarck Yengi - Legal & Compliance" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Legal &amp; Compliance</span>
+            <h3>Advocate Bismarck Yengi</h3>
+            <p>Oversees regulatory compliance, media ethics, licensing standards, and risk governance.</p>
+          </div>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-photo">
+            <img src="images/board/8.jpg" alt="Tylor - Board Secretary" />
+          </div>
+          <div class="staff-info">
+            <span class="role-badge">Board Secretary</span>
+            <h3>Tylor</h3>
+            <p>Maintains board resolutions, official records, governance schedules, and stakeholder communications.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Program Schedule -->
+  <section id="schedule" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">On-Air Lineup</span>
+        <h2>Daily &amp; Weekly Program Schedule</h2>
+        <p>Filter shows by day or category to never miss your favorite broadcast.</p>
+      </div>
+
+      <div class="schedule-controls">
+        <div class="day-tabs" id="day-tabs">
+          <button class="tab-btn active" data-day="weekday">Mon - Fri</button>
+          <button class="tab-btn" data-day="saturday">Saturday</button>
+          <button class="tab-btn" data-day="sunday">Sunday</button>
+        </div>
+        <select id="category-filter" class="filter-select" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="gospel">Gospel &amp; Inspiration</option>
+          <option value="news">News &amp; Current Affairs</option>
+          <option value="youth">Youth &amp; Education</option>
+          <option value="community">Community Talk Shows</option>
+        </select>
+      </div>
+
+      <div class="schedule-list" id="schedule-list">
+        <!-- Populated dynamically via js/main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Shows & Presenters -->
+  <section id="presenters" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Voices Behind the Mic</span>
+        <h2>Featured Shows &amp; On-Air Hosts</h2>
+        <p>Meet the passionate broadcasters who keep Ebenezer FM vibrant every day.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="presenter-card">
+          <img src="images/morning glory.avif" alt="Morning Glory Show" onerror="this.src='images/staff/presenter1.png'" />
+          <div class="card-body">
+            <span class="card-badge">6:00 AM - 10:00 AM</span>
+            <h3>Morning Glory &amp; Devotion</h3>
+            <p class="host">Hosted by Daniel Wani &amp; Grace</p>
+            <p>Start your morning energized with uplifting praise, scripture reflections, traffic updates, and morning headlines.</p>
+          </div>
+        </article>
+
+        <article class="presenter-card">
+          <img src="images/community.avif" alt="Midday Community Pulse" onerror="this.src='images/staff/presenter2.png'" />
+          <div class="card-body">
+            <span class="card-badge">10:00 AM - 2:00 PM</span>
+            <h3>Midday Community Pulse</h3>
+            <p class="host">Hosted by Samuel Mogga</p>
+            <p>Interactive call-ins, health and agriculture tips, local business spotlights, and midday news bulletins.</p>
+          </div>
+        </article>
+
+        <article class="presenter-card">
+          <img src="images/evening.avif" alt="Evening Praise & Reflections" onerror="this.src='images/staff/presenter3.png'" />
+          <div class="card-body">
+            <span class="card-badge">6:00 PM - 10:00 PM</span>
+            <h3>Evening Praise &amp; Reflections</h3>
+            <p class="host">Hosted by Ruth Kiden</p>
+            <p>Unwind with timeless worship classics, listener song dedications, and inspiring testimonies.</p>
+          </div>
+        </article>
+      </div>
+      <div style="text-align:center; margin-top: 2rem;">
+        <a href="staff.html" class="btn btn-primary">View All 8 Radio Staff Members &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- News, Gallery & Podcasts -->
+  <section id="media" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Station Updates</span>
+        <h2>Community News, Gallery &amp; Podcasts</h2>
+      </div>
+
+      <div id="news" class="media-layout">
+        <div class="news-featured">
+          <img src="images/youths1.avif" alt="Ebenezer FM Community Youth Forum" onerror="this.style.display='none'" />
+          <div class="news-content">
+            <span class="news-date">Community Impact &bull; Latest Update</span>
+            <h3>Ebenezer FM Launches Annual Youth Leadership &amp; Education Broadcast Forum</h3>
+            <p>
+              Bringing students, educators, and local entrepreneurs together live on air to discuss digital skills,
+              career mentorship, and community development initiatives across our broadcast region.
+            </p>
+            <a href="#contact" class="text-link">Partner With Our Outreach Team &rarr;</a>
+          </div>
+        </div>
+
+        <div id="podcasts" class="podcast-box">
+          <h3>Recent On-Demand Broadcasts</h3>
+          <div class="podcast-item">
+            <div>
+              <strong>Building Resilient Families</strong>
+              <span>Family Matters &bull; 38 mins</span>
+            </div>
+            <button class="btn-mini play-sample-btn" data-title="Podcast: Building Resilient Families">&#9654; Play</button>
+          </div>
+          <div class="podcast-item">
+            <div>
+              <strong>Youth &amp; Digital Innovation Today</strong>
+              <span>Campus &amp; Youth Hour &bull; 45 mins</span>
+            </div>
+            <button class="btn-mini play-sample-btn" data-title="Podcast: Youth &amp; Digital Innovation">&#9654; Play</button>
+          </div>
+          <div class="podcast-item">
+            <div>
+              <strong>Sunday Inspirational Sermon Replay</strong>
+              <span>Sunday Worship &bull; 52 mins</span>
+            </div>
+            <button class="btn-mini play-sample-btn" data-title="Podcast: Sunday Sermon Replay">&#9654; Play</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample Photo Gallery -->
+      <div id="gallery" class="gallery-section">
+        <h3>Studio &amp; Event Highlights</h3>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/sample.avif" alt="Main On-Air Studio" onerror="this.style.display='none'" />
+            <figcaption>Main Digital On-Air Control Room</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/sample3.avif" alt="Morning Show Broadcast" onerror="this.style.display='none'" />
+            <figcaption>Live Morning Show Production</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/sample1.avif" alt="Outside Broadcast Team" onerror="this.style.display='none'" />
+            <figcaption>Community Outside Broadcast Coverage</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Song Request Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2>Connect With Ebenezer FM</h2>
+          <p>Send a song request, share a community news tip, or inquire about advertising and sponsorships.</p>
+          <ul class="contact-details">
+            <li><strong>Studio Line:</strong> +211 (0) 912 000 000</li>
+            <li><strong>Email:</strong> info@ebenezerfmradio.com</li>
+            <li><strong>Frequency:</strong> 96.7 MHz FM &amp; Online</li>
+            <li><strong>Broadcast Hours:</strong> 24 Hours / 7 Days a Week</li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" required placeholder="Enter your full name" />
+            </div>
+            <div class="form-group">
+              <label for="inquiry-type">Message Type</label>
+              <select id="inquiry-type">
+                <option value="Song Request / Shoutout">Song Request / Shoutout</option>
+                <option value="Advertising &amp; Sponsorship">Advertising &amp; Sponsorship</option>
+                <option value="Community News Tip">Community News Tip</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Email or Phone</label>
+            <input type="text" id="sender-email" required placeholder="you@example.com or phone number" />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" rows="4" required placeholder="Write your dedication, news tip, or inquiry..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send to Studio</button>
+          <p id="form-feedback" class="form-feedback" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ebenezer FM Radio</h3>
+        <p>Broadcasting hope, truth, music, and community empowerment 24/7 on 96.7 MHz.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html#about">Station Profile</a></li>
+          <li><a href="index.html#board-of-governors">Board of Governors (8)</a></li>
+          <li><a href="index.html#schedule">Program Schedule</a></li>
+          <li><a href="staff.html">Our Staff (8 Members)</a></li>
+          <li><a href="index.html#contact">Advertise With Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="index.html#schedule">Morning Glory</a></li>
+          <li><a href="index.html#schedule">Community Pulse</a></li>
+          <li><a href="index.html#schedule">Youth &amp; Campus Hour</a></li>
+          <li><a href="index.html#schedule">Evening Praise</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ebenezer FM Radio (96.7 MHz). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
